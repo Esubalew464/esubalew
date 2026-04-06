@@ -1,0 +1,7 @@
+{
+  "buildCommand": "rm -rf .next .turbo && pnpm run build",
+  "installCommand": "pnpm install --no-frozen-lockfile",
+  "env": {
+    "SKIP_BUILD_CACHE": "1"
+  }
+}
